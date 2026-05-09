@@ -1,0 +1,114 @@
+{
+  "expo": {
+    "name": "Buddo",
+    "slug": "buddo",
+    "scheme": "buddo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFBF5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.wrexa.buddo",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Buddo uses the camera so you can scan medical reports, take belly-bump photos, and capture milestone moments with your baby.",
+        "NSPhotoLibraryUsageDescription": "Buddo lets you attach photos from your library to milestones, memories, and medical documents — all stored only on this device.",
+        "NSPhotoLibraryAddUsageDescription": "Buddo saves photos and exports back to your library when you choose to share them.",
+        "NSMicrophoneUsageDescription": "Buddo records your baby's voice memories — first laugh, first words, lullabies — and stores them only on this device.",
+        "NSUserTrackingUsageDescription": "Buddo does not track you across other apps or websites. We use this only if you opt in to personalised content recommendations.",
+        "NSLocationWhenInUseUsageDescription": "Buddo uses your location only to find nearby children's hospitals, clinics, and pharmacies. Your location is never stored or shared.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.wrexa.buddo",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFBF5"
+      },
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO",
+        "READ_MEDIA_AUDIO",
+        "VIBRATE",
+        "POST_NOTIFICATIONS",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "anthropicApiKey": "",
+      "openaiApiKey": "",
+      "geminiApiKey": "AIzaSyBy1ymW2AK3-gxACRO_zwC9r2xW7T1p_vc",
+      "imageProvider": "gemini",
+      "apiProxyUrl": "",
+      "apiProxySecret": "",
+      "eas": {
+        "projectId": ""
+      },
+      "stripe": {
+        "publishableKey": "pk_live_51TAqwUEAyo4OdJQjYgNVyNUZTs6nKqcSzIlcUYQYKsxfLabTwGRiCG25f5KKDqZmDw0lFhtHdizy5TFO99Vrzho300F8WzSv0z",
+        "paymentLinks": {
+          "premium_monthly": "",
+          "premium_yearly": "",
+          "family_monthly": "",
+          "family_yearly": ""
+        }
+      }
+    },
+    "plugins": [
+      "expo-localization",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow Buddo to access your photos to attach images to milestones, memories, and medical documents.",
+          "cameraPermission": "Allow Buddo to use the camera so you can scan medical reports and capture moments."
+        }
+      ],
+      [
+        "expo-document-picker",
+        {
+          "iCloudContainerEnvironment": "Production"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#FFFBF5",
+          "androidMode": "default"
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow Buddo to access the microphone so you can record voice memories like your baby's first laugh, first words, and heartbeat."
+        }
+      ],
+      "expo-web-browser",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Buddo to use your location to find nearby children's hospitals, clinics, and pharmacies."
+        }
+      ]
+    ]
+  }
+}
